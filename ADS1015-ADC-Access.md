@@ -53,4 +53,4 @@ Running this (*ads1015.sh*) scripts gives the following results:
 ### Scale
 The methods above show the raw ADS1015 input voltages in milli-Volt. This roughly half the input voltage on the connectors pins. So a reading of 1600 mV would indicate an input voltage of 3.20 Volts on the connector. The programmable gain amplifier of the ADS1015 is set to +/- 2.048 Volt input range, as only the positive input range is used, this gives exactly 1 mV resolution.
 
-For more details on the converter and input scaling, download the [**BeBoPr++ User Manual**](https://github.com/modmaker/BeBoPr-plus-plus) and the [**ADS1015 datasheet**](http://www.ti.com/cn/lit/gpn/ads1015).
+For more details on the converter and input scaling, download the [**BeBoPr++ User Manual**](https://github.com/modmaker/BeBoPr-plus-plus/blob/master/BeBoPr++%20User%20Manual.pdf?raw=true) and the [**ADS1015 datasheet**](http://www.ti.com/cn/lit/gpn/ads1015).
