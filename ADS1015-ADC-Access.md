@@ -36,7 +36,7 @@ Running this code shows the voltages at the three ADC inputs:
 
 ### ADC access via ADS1015 driver
 
-If the driver is installed, getting the results is as simple as reading a file from the *sysfs* tree. Instructions on how to install the driver can be found at ["ADS1015 Driver Installation"](https://github.com/modmaker/BeBoPr/wiki/ADS1015-Driver-Installation)
+If the driver is installed, getting the results is as simple as reading a file from the *sysfs* tree. Instructions on how to install the driver can be found at ["ADS1015 Driver Installation"](https://github.com/modmaker/BeBoPr-plus-plus/wiki/ADS1015-Driver-Installation)
 
 	#!/bin/sh
 	for ch in 4 5 6 ; do
