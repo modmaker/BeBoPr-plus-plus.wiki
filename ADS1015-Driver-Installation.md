@@ -63,7 +63,7 @@ First check whether such a file is already present on the BeagleBone:
 	/lib/firmware/ads1015-A0.dtbo
 	linuxcnc@arm:~$
 
-The output above shows that the file exists, otherwise [create the overlay from scratch](https://github.com/modmaker/BeBoPr/wiki/ADS1015-device-tree-overlay).
+The output above shows that the file exists, otherwise [create the overlay from scratch](https://github.com/modmaker/BeBoPr-plus-plus/wiki/ADS1015-device-tree-overlay).
 
 Now the cape manager can be used to load the overlay, but first have a look at the configuration before loading the overlay:
 
