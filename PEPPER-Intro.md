@@ -1,5 +1,5 @@
 
-# PEPPER Intro
+# Intro
 
 The PEPPER board is a stepper driver board designed as add-on for the BeBoPr series of boards. It can be used instead of the on-board Pololu or StepStick modules and adds an extra (fifth) axis to the BeBoPr++.
 

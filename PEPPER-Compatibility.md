@@ -1,4 +1,4 @@
-# PEPPER Compatibility (TODO)
+# Compatibility (TODO)
 
 ## BeBoPr
 

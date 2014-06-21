@@ -1,4 +1,4 @@
-# PEPPER Kit Assembly
+# Kit Assembly
 
 ![](http://imagizer.imageshack.us/v2/320x240q90/834/znl7.jpg)
 
@@ -16,9 +16,10 @@ The RoHS compliant parts should be soldered with lead-free solder for maximum re
 ### Step 1 - Mount Stepper Motor Connectors
 The stepper motor connectors are the six **white** 4-pin Molex headers. These should be soldered into positions J4, J5, J6, J7, J8 and J9 on the PCB. The rubber band in combination with the heat sink can be used to hold the connectors in place during soldering. Although not critical, make sure to orient the connectors properly.
 
-![](http://imagizer.imageshack.us/v2/320x240q90/842/lpe5a.jpg)
-![](http://imagizer.imageshack.us/v2/320x240q90/823/0xvue.jpg)
-![](http://imagizer.imageshack.us/v2/320x240q90/829/7lsd.jpg)
+|![](http://imagizer.imageshack.us/v2/320x240q90/842/lpe5a.jpg)|heatsink holds connectors down|
+|---|---|
+|![](http://imagizer.imageshack.us/v2/320x240q90/823/0xvue.jpg)|rubber band keeps heatsink in place|
+|![](http://imagizer.imageshack.us/v2/320x240q90/829/7lsd.jpg)|side view|
 
 First solder one pin of each connector and then check whether all connectors are aligned properly before soldering the remaining pins.
 

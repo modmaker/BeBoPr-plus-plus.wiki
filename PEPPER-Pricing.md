@@ -1,4 +1,4 @@
-# PEPPER Pricing
+# Pricing
 
 The following (special) prices are valid only when combined with a BeBoPr++ order, since that involves no extra shipping and handling costs.
 

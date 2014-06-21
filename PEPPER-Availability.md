@@ -1,4 +1,4 @@
-# PEPPER as Kit or Assembled
+# Kit or Assembled
 
 Note: Referring to a 'BeBoPr' in the following text can mean any one of the BeBoPr family of boards: The original BeBoPr, the BeBoPr+ and the BeBoPr++. [Click here for compatibility notes](PEPPER-Compatibility).
 
