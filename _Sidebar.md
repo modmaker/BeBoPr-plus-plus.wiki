@@ -1,0 +1,21 @@
+# WIKI pages
+
+## BeBoPr++
+BeagleBone interface for CNC and 3D printers.
+- The [User Manual](../blob/master/BeBoPr%2B%2B User Manual.pdf)
+- [Documentation repository](..)
+- 3D Printer Software [BeBoPr](../../BeBoPr) or [MachineKit](http://www.machinekit.io)
+- CNC Software [MachineKit](http://www.machinekit.io) or [LinuxCNC](http://linuxcnc.org/).
+- [Product Page](http://elinux.org/BeBoPr++) on Embedded Linux Wiki
+
+## PEPPER
+The 5-axis stepper driver extension for the BeBoPr.
+- [Introduction](PEPPER-Intro)
+- [Kit or Assembled](PEPPER-Availability)
+- [Prices](PEPPER-Pricing)
+- [Signals and Connectors](PEPPER-Signals)
+- [Compatibility](PEPPER-Compatibility)
+- [Board Configuration](PEPPER-Configuration)
+- [Kit Assembly](PEPPER-Assembly)
+- [Keeping it Cool](PEPPER-Keep-It-Cool)
+
