@@ -16,6 +16,6 @@ The 5-axis stepper driver extension for the BeBoPr.
 - [Signals and Connectors](PEPPER-Signals)
 - [Compatibility](PEPPER-Compatibility)
 - [Board Configuration](PEPPER-Configuration)
-- [Kit Assembly](PEPPER-Assembly)
+- [Kit Assembly](PEPPER-Kit-Assembly)
 - [Keeping it Cool](PEPPER-Keep-It-Cool)
 
