@@ -6,7 +6,7 @@ The following tables show all the connectors with associated signals. If in doub
 The board has nine connectors, the most important ones are:
 [J1](#J1) for the interface to the BeBoPr, [J3](#J3) for stepper motor power, and [J4 up to J9](#J4) for the stepper motors.
 
-<a name="J3"></a>
+<a name="J1"></a>
 ### J1 - interface connector
 
 The table below gives an overview of the signals on the 16 pin header connector. Numbering for this connector is as usual for header connectors: One even row and one odd row of pin numbers.
