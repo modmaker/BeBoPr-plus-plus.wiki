@@ -1,4 +1,3 @@
-
 # Intro
 
 The PEPPER board is a stepper driver board designed as add-on for the BeBoPr series of boards. It can be used instead of the on-board Pololu or StepStick modules and adds an extra (fifth) axis to the BeBoPr++.
@@ -39,4 +38,4 @@ Some older BeBoPr boards may require a small hardware modification (e.g. adding 
 More information on how to connect multiple PEPPERs to a single BeBoPr will follow soon.
 
 ## How to Buy
-The PEPPER can be bought either as [kit](PEPPER-Availability#DIY-Kit) (without the though hole components mounted) or as completely [assembled board](PEPPER-Availability#Fully-Assembled). In both cases, the partially (SMD) assembled boards have been fully tested. [The prices](PEPPER-Prices) for the kit and fully assembled board differ, the kit being slightly cheaper. Ordering can be done via the usual (BeBoPr) way: via email. See at the end of the [BeBoPr++ product page](http://elinux.org/BeBoPr++) at elinux.org for the email address.
+The PEPPER can be bought either as [kit](PEPPER-Availability#DIY-Kit) (without the though hole components mounted) or as completely [assembled board](PEPPER-Availability#Fully-Assembled). In both cases, the partially (SMD) assembled boards have been fully tested. [The prices](PEPPER-Pricing) for the kit and fully assembled board differ, the kit being slightly cheaper. Ordering can be done via the usual (BeBoPr) way: via email. See at the end of the [BeBoPr++ product page](http://elinux.org/BeBoPr++) at elinux.org for the email address.
