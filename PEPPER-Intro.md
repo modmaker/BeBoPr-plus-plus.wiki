@@ -14,7 +14,7 @@ The PEPPER board is a stepper driver board designed as add-on for the BeBoPr ser
 - fast [change of configurations](PEPPER-States) via hardware select lines.
 - [flexible cooling](PEPPER-Keep-It-Cool) options depending on use.
 - non-volatile configuration of stepper driver settings.
-- attaches directly to the BeBoPr.
+- attaches directly to the BeBoPr or via a ribbon cable.
 
 ## Supported software
 
@@ -31,11 +31,11 @@ In fact, no special software is necessary to use the PEPPER to drive motors, but
 - BeBoPr R3 by circuitco
 - custom hardware that uses step/dir/ena signals as output
   
-Some older BeBoPr boards may require a small hardware modification (e.g. adding a wire), see [here](PEPPER-Compatibility) for more information.
+Some of the BeBoPr boards may require closing a solder bridge or jumper, see [here](PEPPER-Compatibility) for more information.
 
 ## Future developments
 
-More information on how to connect multiple PEPPERs to a single BeBoPr will follow soon.
+Some information on how to connect multiple PEPPERs (e.g. to **control 10 or more axes**) to a single BeBoPr can be found [here](PEPPER-Future-Developments).
 
 ## How to Buy
 The PEPPER can be bought either as [kit](PEPPER-Availability#DIY-Kit) (without the though hole components mounted) or as completely [assembled board](PEPPER-Availability#Fully-Assembled). In both cases, the partially (SMD) assembled boards have been fully tested. [The prices](PEPPER-Pricing) for the kit and fully assembled board differ, the kit being slightly cheaper. Ordering can be done via the usual (BeBoPr) way: via email. See at the end of the [BeBoPr++ product page](http://elinux.org/BeBoPr++) at elinux.org for the email address.

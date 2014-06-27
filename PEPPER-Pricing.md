@@ -6,8 +6,8 @@ TODO: Prices for separate orders will be added once costs have been determined. 
 
 | item |price |
 |:-------|-------:|
-| complete kit  | 55.50 |
-| fully assembled |  62.00 |
+| complete kit  | &euro; 55.50 |
+| fully assembled | &euro;  62.00 |
 | S&H with BeBoPr orders | free |
 
 All prices are in EUROs and exclude applicable taxes (e.g. VAT).
