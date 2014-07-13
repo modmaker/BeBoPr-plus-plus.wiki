@@ -6,6 +6,7 @@ The PEPPER is sold as partially assembled kit and fully assembled. In both cases
 
 [**PEPPER prices can be found here.**](PEPPER-Pricing)
 
+<a name="kit"></a>
 ## DIY Kit
 The PEPPER PCB and all SMD components have been assembled, the on-board firmware has been programmed and the board has passed the functional test. You must mount the though hole type components yourself. These components are the eight connectors and  a single large electrolytic capacitor.
 
@@ -51,10 +52,11 @@ Everything unpacked.
 ![](http://imagizer.imageshack.us/v2/320x240q90/820/qlg9.jpg)
 Assembled with connector parts for 5th motor.
 
+<a name="assembled"></a>
 ## Fully Assembled
 The fully assembled PEPPER comes with all the components from the kit already mounted.
 
-In addition to that, the heat sink has an extra hole that allows the PEPPER to be mounted on an even bigger heat sink.
+In addition to that, the heat sink has an extra hole that allows the PEPPER to be mounted on an even bigger heat sink as shown below
 
 |![Power PEPPER](http://imagizer.imageshack.us/v2/320x240q90/845/gobc.jpg)|![Power PEPPER connected to BeBoPr++](http://imagizer.imageshack.us/v2/320x240q90/836/7zce.jpg)|
 |---|---|
