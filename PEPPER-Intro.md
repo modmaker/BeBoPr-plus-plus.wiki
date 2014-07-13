@@ -1,8 +1,8 @@
 # Intro
 
-The PEPPER board is a stepper driver board designed as add-on for the BeBoPr series of boards. It can be used instead of the on-board Pololu or StepStick modules and adds an extra (fifth) axis to the BeBoPr++.
+The PEPPER board is a stepper driver board designed as add-on for the BeBoPr series of boards. It can be used instead of the on-board Pololu or StepStick modules and adds an extra (fifth) axis to the BeBoPr++. **With the new DECAMUX cable, two PEPPERs can connect to a single BeBopr, giving 10 axes to control**.
 
-*For anyone wondering about the name: It comes from the project name "Penta stEPPER", and combined it will make your BeBoPr really hot ;-)*
+*For anyone wondering about the name: It comes from the project name "PEnta stePPER", and it adds some spice to your BeBoPr.*
 
 ## Features
 
@@ -14,14 +14,16 @@ The PEPPER board is a stepper driver board designed as add-on for the BeBoPr ser
 - fast [change of configurations](PEPPER-States) via hardware select lines.
 - [flexible cooling](PEPPER-Keep-It-Cool) options depending on use.
 - non-volatile configuration of stepper driver settings.
-- attaches directly to the BeBoPr or via a ribbon cable.
+- attaches directly to the BeBoPr or via a single 16-wire ribbon cable (included).
+- two connectors on the Z axis for parallel operation of two motors.
+- three LEDs to show the (active) state of the drivers. 
 
 ## Supported software
 
 - MachineKit (a fork of LinuxCNC, formerly EMC2)
 - The BeBoPr 3D printer software (currently only 4 axes).
 
-In fact, no special software is necessary to use the PEPPER to drive motors, but to [configure the board](PEPPER Configuration) with new settings, some software is needed. Both MachineKit and the BeBoPr software are open source and can be used as template for other applications.
+In fact, no special software is necessary to use the PEPPER to drive motors, but to [configure the board](PEPPER Configuration) with new settings, some software is needed. Both MachineKit and the BeBoPr software include that utility. This is all open source software and can be used as template for custom applications.
 
 ## Supported controllers
 
@@ -35,7 +37,7 @@ Some of the BeBoPr boards may require closing a solder bridge or jumper, see [he
 
 ## Future developments
 
-Some information on how to connect multiple PEPPERs (e.g. to **control 10 or more axes**) to a single BeBoPr can be found [here](PEPPER-Future-Developments).
+Some information on how to connect multiple PEPPERs to a single BeBoPr (e.g. to **more than 5 axes**) can be found [here](PEPPER-Future-Developments). See also the [announcement made here](https://groups.google.com/forum/#!topic/machinekit/0aYZ0jUaGkY).
 
 ## How to Buy
-The PEPPER can be bought either as [kit](PEPPER-Availability#DIY-Kit) (without the though hole components mounted) or as completely [assembled board](PEPPER-Availability#Fully-Assembled). In both cases, the partially (SMD) assembled boards have been fully tested. [The prices](PEPPER-Pricing) for the kit and fully assembled board differ, the kit being slightly cheaper. Ordering can be done via the usual (BeBoPr) way: via email. See at the end of the [BeBoPr++ product page](http://elinux.org/BeBoPr++) at elinux.org for the email address.
+The PEPPER can be bought either as [kit](PEPPER-Availability#DIY-Kit) (without the though hole components mounted) or as completely [assembled board](PEPPER-Availability#Fully-Assembled). In both cases, the partially (SMD) assembled boards have been fully tested. [The prices](PEPPER-Pricing) for the kit and fully assembled board differ, the kit being slightly cheaper itself, and much cheaper to ship. Ordering can be done via the usual (BeBoPr) way: via email. See at the end of the [BeBoPr++ product page](http://elinux.org/BeBoPr++) at elinux.org for the email address.
