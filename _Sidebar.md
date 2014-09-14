@@ -2,6 +2,7 @@
 
 ## BeBoPr++
 BeagleBone interface for CNC and 3D printers.
+- [Home](../../BeBoPr++)
 - The [User Manual](../blob/master/BeBoPr%2B%2B User Manual.pdf)
 - [Documentation repository](..)
 - 3D Printer Software [BeBoPr](../../BeBoPr) or [MachineKit](http://www.machinekit.io)
@@ -19,3 +20,10 @@ The 5-axis stepper driver extension for the BeBoPr.
 - [Kit Assembly](PEPPER-Kit-Assembly)
 - [Keeping it Cool](PEPPER-Keep-It-Cool)
 
+## DECAMUX
+Expand BeBoPr++ control to 10 axes.
+- [Home](../../DECAMUX)
+
+## TAKE-5
+5-axis stepper driver carrier for the BeBoPr.
+- [Home](../../TAKE-5)
