@@ -23,6 +23,7 @@ The 5-axis stepper driver extension for the BeBoPr.
 ## DECAMUX
 Expand BeBoPr++ control to 10 axes.
 - [Home](../../DECAMUX)
+- [MachineKit port](../../machinekit/tree/feature/poc-decamux)
 
 ## TAKE-5
 5-axis stepper driver carrier for the BeBoPr.
