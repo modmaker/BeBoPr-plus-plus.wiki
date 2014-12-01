@@ -28,3 +28,7 @@ Expand BeBoPr++ control to 10 axes.
 ## TAKE-5
 5-axis stepper driver carrier for the BeBoPr.
 - [Home](../../TAKE-5)
+
+## XTRUDR
+3-axis stepper driver carrier + 4 PWM outputs for the BeBoPr.
+- [Home](../../XTRUDR)
