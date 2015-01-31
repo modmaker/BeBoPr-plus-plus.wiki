@@ -32,3 +32,7 @@ Expand BeBoPr++ control to 10 axes.
 ## XTRUDR
 3-axis stepper driver carrier + 4 PWM outputs for the BeBoPr.
 - [Home](../../XTRUDR)
+
+## J5-BOB
+Breakout board for easy wiring of external stepper drivers.
+- [Home](../../J5-BOB)
