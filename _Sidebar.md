@@ -2,7 +2,7 @@
 
 ## BeBoPr++
 BeagleBone interface for CNC and 3D printers.
-- [Home](../../BeBoPr++)
+- [Home](../../BeBoPr-plus-plus)
 - The [User Manual](../blob/master/BeBoPr%2B%2B User Manual.pdf)
 - [Documentation repository](..)
 - 3D Printer Software [BeBoPr](../../BeBoPr) or [MachineKit](http://www.machinekit.io)
