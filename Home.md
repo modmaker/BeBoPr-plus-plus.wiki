@@ -4,6 +4,6 @@ This site is the main information resource for the BeBoPr++ machinecontroller an
 
 **For quick access, select an item from the menu bar on the right.**
 
-The [forum](forum.bebopr.info) also contains information, but is currently closed for new registrations because of massive abuse by spammers.
+The [forum](http://forum.bebopr.info) also contains information, but is currently closed for new registrations because of massive abuse by spammers.
 
-Also check [blog](blog.bebopr.info) for new developments.
+Also check [blog](http://blog.bebopr.info) for new developments.
