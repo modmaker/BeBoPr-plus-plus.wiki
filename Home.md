@@ -1,4 +1,4 @@
-# Welcome to the BeBoPr-plus-plus wiki!
+# Welcome to the BeBoPr++ wiki!
 
 This site is the main information resource for the BeBoPr++ machinecontroller and the other interface boards.
 
